@@ -1,0 +1,144 @@
+@font-face {
+    font-family: poppins;
+    src: url(./Poppins-Regular.ttf);
+}
+@font-face {
+    font-family: poppins-semiblack;
+    src: url(./Poppins-SemiBold.ttf);
+}
+@font-face {
+    font-family: poppins-black;
+    src: url(./Poppins-Bold.ttf);
+}
+
+@font-face {
+    font-family: monu;
+    src: url(./Montserrat-Regular.ttf);
+}
+@font-face {
+    font-family: monu-black;
+    src: url(./Montserrat-ExtraBold.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+
+    height: 100%;
+    width: 100%;
+
+}
+main{
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+.left-bg{
+    background-color: #FAC50B;
+    height: 100%;
+    width: 62%;
+    position: absolute;
+}
+.right-bg{
+    background-color: #FBE8B4;
+    height: 100%;
+    width: 38%;
+    position: absolute;
+    left: 62%;
+}
+.pokemonLogo{
+    position: absolute;
+    width: 190px;
+    top: 3%;
+    left: 1%;
+}
+.ri-menu-line{
+    position: absolute;
+    font-size: 50px;
+    top: 4%;
+    left:94%
+}
+.content{
+    position: absolute;
+    width:429px;
+    top:30%;
+    left: 5%;
+}
+.content .generation{
+
+    font-family: poppins-semiblack;
+    font-size: 16px;
+    letter-spacing: 6px;
+    font-weight: 900;
+}
+.content .pokemon-name{
+
+    font-family: poppins-black;
+    font-size: 120px;
+}
+.content .about{
+
+    font-family: poppins;
+    font-size: 18px;
+    line-height: 35px;
+    margin-bottom: 20px;
+}
+.content .data{
+    font-family: poppins-semiblack;
+    font-size: 20px;
+}
+.content .data::before {
+    content: '';
+    display: inline-block;
+    width: 40px;
+    height: 2px;
+    background-color: black;
+    margin-right: 12px;
+    vertical-align: middle;
+}
+.pokemonimg{
+    background-image: url(./pikachuHD.png); 
+    position: absolute;
+    top: 20%;
+    left:45%;
+    height: 600px;
+    width: 600px;
+    background-size: cover;
+    background-position: center;
+}
+.pokeball{
+    position: absolute;
+    top:83%;
+    left: 5%;
+}
+.pokeball img{
+    width: 200px;
+    opacity: 0.15;
+}
+.vertical-nav{
+    width: 50px;
+    height: 150px;
+    position: absolute;
+    top: 47%;
+    left: 95%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+
+}
+.vertical-nav .nav-item{
+    width: 12px;
+    height: 12px;
+    background-color: #FAC50B;
+    border-radius: 50%;
+    transition: background-color, 0.15s;
+}
+
+.vertical-nav .nav-item:first-child {
+    background-color: black; 
+    width: 15px;
+    height: 15px;
+}
