@@ -1,23 +1,23 @@
 @font-face {
     font-family: poppins;
-    src: url(./Poppins-Regular.ttf);
+    src: url(./fonts/Poppins-Regular.ttf);
 }
 @font-face {
     font-family: poppins-semiblack;
-    src: url(./Poppins-SemiBold.ttf);
+    src: url(./fonts/Poppins-SemiBold.ttf);
 }
 @font-face {
     font-family: poppins-black;
-    src: url(./Poppins-Bold.ttf);
+    src: url(./fonts/Poppins-Bold.ttf);
 }
 
 @font-face {
     font-family: monu;
-    src: url(./Montserrat-Regular.ttf);
+    src: url(./fonts/Montserrat-Regular.ttf);
 }
 @font-face {
     font-family: monu-black;
-    src: url(./Montserrat-ExtraBold.ttf);
+    src: url(./fonts/Montserrat-ExtraBold.ttf);
 }
 *{
     margin: 0;
@@ -99,7 +99,7 @@ main{
     vertical-align: middle;
 }
 .pokemonimg{
-    background-image: url(./pikachuHD.png); 
+    background-image: url(./images/pikachuHD.png); 
     position: absolute;
     top: 20%;
     left:45%;
